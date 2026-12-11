@@ -21,10 +21,8 @@ Supports the conciliator or mediator before, during and after a session at a cou
 
 ## License
 
-An open-source license will be added soon.
+Code: Apache License 2.0 (see LICENSE). Documentation: CC BY 4.0.
 
 ## Author
 
 Luciana Drimel Dias, co-founder of CR Connection: https://cr-connection.net
-# porta-certa
-Open, privacy-first AI tools for court conciliators and mediators in Brazil.
