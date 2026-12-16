@@ -14,9 +14,10 @@ Watch: https://youtu.be/N_t3rnZpoWE
 
 Supports the conciliator or mediator before, during and after a session at a court mediation center (CEJUSC). It works only from what the parties tell the mediator: no case file, no access to court systems, no contact with the parties. It never decides. Each session starts and ends from zero: nothing is stored.
 
-- Try it (Portuguese): https://cr-connection.net/extras/mediador-360-tribunal.html
-- User manual with an 18-minute test script: https://cr-connection.net/extras/manual-mediador-360-tribunal.pdf
-- Scope: https://cr-connection.net/extras/escopo-mediador-360-tribunal.pdf
+- Try it: https://cr-connection.net/extras/mediador-360-tribunal-en.html
+- User manual with an 18-minute test script: https://cr-connection.net/extras/manual-mediador-360-tribunal-en.pdf
+- Scope: https://cr-connection.net/extras/escopo-mediador-360-tribunal-en.pdf
+- Portuguese version: [prototype](https://cr-connection.net/extras/mediador-360-tribunal.html) · [manual](https://cr-connection.net/extras/manual-mediador-360-tribunal.pdf) · [scope](https://cr-connection.net/extras/escopo-mediador-360-tribunal.pdf)
 
 ## Roadmap
 
