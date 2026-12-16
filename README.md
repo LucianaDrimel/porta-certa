@@ -4,6 +4,12 @@ Open, privacy-first AI tools for court conciliators and mediators in Brazil.
 
 **Status:** working prototype. A pilot is proposed for the court mediation center for civil and business cases in Curitiba (Paraná State Court). Not in production.
 
+## Video (2 min)
+
+[![Porta Certa · Mediador 360 (video)](https://img.youtube.com/vi/N_t3rnZpoWE/hqdefault.jpg)](https://youtu.be/N_t3rnZpoWE)
+
+Watch: https://youtu.be/N_t3rnZpoWE
+
 ## Mediador 360, court edition
 
 Supports the conciliator or mediator before, during and after a session at a court mediation center (CEJUSC). It works only from what the parties tell the mediator: no case file, no access to court systems, no contact with the parties. It never decides. Each session starts and ends from zero: nothing is stored.
