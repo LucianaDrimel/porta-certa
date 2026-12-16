@@ -12,7 +12,7 @@ Watch: https://youtu.be/N_t3rnZpoWE
 
 ## Mediador 360, court edition
 
-Supports the conciliator or mediator before, during and after a session at a court mediation center (CEJUSC). It works only from what the parties tell the mediator: no case file, no access to court systems, no contact with the parties. It never decides. Each session starts and ends from zero: nothing is stored.
+Supports the conciliator or mediator before, during and after a session at a court mediation center (CEJUSC). It works only from what the parties tell the mediator: no case file, no access to court systems, no contact with the parties. It never decides. Nothing is stored: notes are erased after each session, everything when the page closes.
 
 - Try it: https://cr-connection.net/extras/mediador-360-tribunal-en.html
 - User manual with an 18-minute test script: https://cr-connection.net/extras/manual-mediador-360-tribunal-en.pdf
